@@ -1,0 +1,14 @@
+name: EnchantCap
+version: '${version}'
+main: de.enchantcap.EnchantCap
+api-version: '26.2'
+description: Serverweite Maximal-Stufen fuer Verzauberungen (Standard - Density max. 3)
+commands:
+  enchantcap:
+    description: EnchantCap verwalten
+    usage: /enchantcap <reload|scan>
+    permission: enchantcap.admin
+permissions:
+  enchantcap.admin:
+    description: Darf /enchantcap nutzen
+    default: op

@@ -1,0 +1,36 @@
+# ======================================================================
+#  EnchantCap - config.yml
+#  Begrenzt Verzauberungen serverweit auf eine Maximalstufe.
+#  Nach Aenderungen: /enchantcap reload
+# ======================================================================
+
+# Maximalstufen. Schluessel = Name der Verzauberung (minecraft:-Namen ohne Prefix).
+# Density (Streitkolben) ist standardmaessig auf Stufe 3 begrenzt (Vanilla: 5).
+caps:
+  density: 3
+  # Weitere Beispiele (einfach Raute entfernen):
+  # breach: 3
+  # sharpness: 5
+
+# Wo wird begrenzt?
+# Immer aktiv: Amboss, Zaubertisch, Loot-Kisten, Vault/Trial-Belohnungen,
+#              am Boden liegende / aufgehobene Items.
+scan:
+  # Inventare aller Online-Spieler regelmaessig pruefen (faengt /give, Creative, alte Items ab).
+  # 0 = aus. 100 Ticks = alle 5 Sekunden.
+  player-inventories-interval-ticks: 100
+  include-ender-chest: true
+  # Kisten, Fass, Shulker usw. beim Oeffnen pruefen
+  opened-containers: true
+  # Auch Items IN Shulkerkisten und Buendeln begrenzen
+  nested-containers: true
+
+# Dem Spieler eine Meldung zeigen, wenn bei einem Scan etwas begrenzt wurde
+notify-player: true
+
+messages:
+  capped: "<yellow>Einige Verzauberungen wurden auf das Server-Maximum begrenzt."
+  reloaded: "<green>EnchantCap neu geladen."
+  scanned: "<green>Alle Online-Spieler wurden geprueft."
+  usage: "<gray>/enchantcap <reload|scan>"
+  no-permission: "<red>Keine Berechtigung."
